@@ -24,8 +24,8 @@
 <rect x="327.0" y="169.6" width="42" height="6.4" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.22s"/>
 <text class="val" x="348.0" y="162.6" text-anchor="middle" font-size="12">12</text>
 <text x="348.0" y="197" text-anchor="middle" font-size="12">May</text>
-<rect x="399.5" y="169.0" width="42" height="7.0" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.28s"/>
-<text class="val" x="420.5" y="162.0" text-anchor="middle" font-size="12">13</text>
+<rect x="399.5" y="169.1" width="42" height="6.9" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.28s"/>
+<text class="val" x="420.5" y="162.1" text-anchor="middle" font-size="12">13</text>
 <text x="420.5" y="197" text-anchor="middle" font-size="12">Jun</text>
 <rect x="472.0" y="176.0" width="42" height="1.0" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.33s"/>
 <text x="493.0" y="197" text-anchor="middle" font-size="12">Jul</text>
@@ -38,6 +38,6 @@
 <rect x="762.0" y="176.0" width="42" height="1.0" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.55s"/>
 <text x="783.0" y="197" text-anchor="middle" font-size="12">Nov</text>
 <rect x="834.5" y="56.0" width="42" height="120.0" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.60s"/>
-<text class="val" x="855.5" y="49.0" text-anchor="middle" font-size="12">224</text>
+<text class="val" x="855.5" y="49.0" text-anchor="middle" font-size="12">226</text>
 <text x="855.5" y="197" text-anchor="middle" font-size="12">Dic</text>
 <text x="22" y="218" font-size="10">Fuente: GitHub · últimos 12 meses calendario</text></svg>
