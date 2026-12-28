@@ -28,7 +28,7 @@ Me interesa trabajar en equipos que valoren la calidad técnica, la investigaci�
 | **ConectaComunidad** — plataforma turística | Desarrollo full stack, arquitectura modular, API REST, bases de datos, gestión por roles y reglas de negocio. MVP en desarrollo. | [Frontend](https://github.com/OscarLuisLujan/MVP-frontend) · [Backend](https://github.com/OscarLuisLujan/MVP-backend) |
 | **Priorización inteligente de inspecciones urbanas** | Proyecto académico en equipo: clasificación y regresión con redes neuronales, procesamiento de imágenes y aplicación web. Evaluación experimental con datos sintéticos. | [Ver proyecto](https://github.com/OscarLuisLujan/ProyectoFinal---IA) |
 | **Backend Tutorías** | Autenticación JWT, validación de datos, control de acceso y persistencia de sesiones. Prototipo backend. | [Ver API](https://github.com/OscarLuisLujan/Proyecto-Backend-tutorias) |
-| **Simulación de escenarios con métodos numéricos** | Modelado matemático, simulaciones interactivas y visualización de datos en la web. | [Ver simulaciones](https://github.com/OscarLuisLujan/Proyecto-Final) |
+| **Simulación de escenarios con métodos numéricos** | Modelado matemático, simulaciones interactivas y visualización de datos en la web. | [Demo web](https://oscarluislujan.github.io/Proyecto-Final/) · [Código](https://github.com/OscarLuisLujan/Proyecto-Final) |
 
 ## Tecnologías y áreas de trabajo
 
