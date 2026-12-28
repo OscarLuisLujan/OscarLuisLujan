@@ -1,4 +1,4 @@
-<h1 align="center">Oscar Luis Luján Nacho</h1>
+<p align="center"><img src="assets/hero.svg" width="100%" alt="Oscar Luis Luján Nacho — Software Developer. Full Stack, UI/UX y arquitectura de software. Disponible para proyecto de grado en 2027. UMSA, La Paz, Bolivia."></p>
 <p align="center"><img src="assets/typing.svg" alt="Full Stack Developer · UI/UX · Arquitectura de software · UMSA · Proyecto de grado 2027" width="680"></p>
 
 <p align="center"><a href="https://www.linkedin.com/in/oscar-luis-luj%C3%A1n-nacho-097184344/"><img src="https://img.shields.io/badge/LinkedIn-380A85?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="#proyectos-destacados"><img src="https://img.shields.io/badge/Proyectos-380A85?style=for-the-badge&logo=github&logoColor=white" alt="Proyectos"></a> <a href="https://oscarluislujan.github.io/OscarLuisLujan/"><img src="https://img.shields.io/badge/Dashboard-380A85?style=for-the-badge&logo=githubactions&logoColor=white" alt="Dashboard interactivo"></a></p>
@@ -23,9 +23,9 @@ He realizado pasantías en **LASIN 2.0** y en la **Unidad TIC de la Facultad de 
 <tr>
 <td width="50%" valign="top">
 
-### LASIN 2.0
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/lasin.png"><img src="assets/motion/lasin.gif" alt="Plataforma académica institucional · Equipo" width="100%"></picture>
 
-<sub><strong>Plataforma académica institucional · Equipo</strong></sub>
+### LASIN 2.0
 
 Módulos académicos, paneles de gestión, notificaciones automatizadas e integración de servicios.
 
@@ -43,9 +43,9 @@ FastAPI · Vue 3 · PostgreSQL · Docker
 </td>
 <td width="50%" valign="top">
 
-### ConectaComunidad
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/conecta.png"><img src="assets/motion/conecta.gif" alt="Marketplace turístico · MVP" width="100%"></picture>
 
-<sub><strong>Marketplace turístico · MVP</strong></sub>
+### ConectaComunidad
 
 Gestión de paquetes, salidas, reservas, pagos y paneles por rol.
 
@@ -65,9 +65,9 @@ Vue 3 · TypeScript · Express · PostgreSQL
 <tr>
 <td width="50%" valign="top">
 
-### IA para inspecciones urbanas
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/ia.png"><img src="assets/motion/ia.gif" alt="IA aplicada · Proyecto académico colaborativo" width="100%"></picture>
 
-<sub><strong>IA aplicada · Proyecto académico colaborativo</strong></sub>
+### IA para inspecciones urbanas
 
 Redes neuronales y análisis de imágenes para estimar riesgo. Evaluación con datos sintéticos.
 
@@ -85,9 +85,9 @@ Python · TensorFlow · OpenCV · Flask
 </td>
 <td width="50%" valign="top">
 
-### Backend Tutorías
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/tutorias.png"><img src="assets/motion/tutorias.gif" alt="API REST · Prototipo" width="100%"></picture>
 
-<sub><strong>API REST · Prototipo</strong></sub>
+### Backend Tutorías
 
 Autenticación JWT, refresh tokens, validaciones, usuarios y persistencia de datos.
 
@@ -107,9 +107,9 @@ Node.js · Express · PostgreSQL
 <tr>
 <td colspan="2" valign="top">
 
-### Modelado matemático y métodos numéricos
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/numericos.png"><img src="assets/motion/numericos.gif" alt="Simulación · Proyecto académico" width="100%"></picture>
 
-<sub><strong>Simulación · Proyecto académico</strong></sub>
+### Modelado matemático y métodos numéricos
 
 Siete escenarios de simulación y visualización de datos aplicados a La Paz.
 
@@ -132,33 +132,69 @@ JavaScript · HTML5 · CSS3 · Chart.js
 
 ## Stack tecnológico
 
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/carousel.png"><img src="assets/motion/carousel.gif" alt="Carrusel continuo de mis 25 tecnologías: frameworks frontend, backend, datos, infraestructura e IA. Todas las tecnologías están detalladas en las tarjetas siguientes." width="100%"></picture></p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/frontend.png"><img src="assets/motion/frontend.gif" alt="Interfaces web" width="100%"></picture>
+
 ### Frontend & UI/UX
-<p><img src="assets/icons/vue.svg" width="54" height="54" alt="Vue 3" title="Vue 3">&nbsp;<img src="assets/icons/typescript.svg" width="54" height="54" alt="TypeScript" title="TypeScript">&nbsp;<img src="assets/icons/javascript.svg" width="54" height="54" alt="JavaScript" title="JavaScript">&nbsp;<img src="assets/icons/react.svg" width="54" height="54" alt="React" title="React">&nbsp;<img src="assets/icons/angular.svg" width="54" height="54" alt="Angular" title="Angular">&nbsp;<img src="assets/icons/html.svg" width="54" height="54" alt="HTML5" title="HTML5">&nbsp;<img src="assets/icons/css.svg" width="54" height="54" alt="CSS3" title="CSS3">&nbsp;<img src="assets/icons/vite.svg" width="54" height="54" alt="Vite" title="Vite"></p>
+
+<p><img src="assets/icons/vue.svg" width="43" height="43" alt="Vue 3" title="Vue 3">&nbsp;<img src="assets/icons/typescript.svg" width="43" height="43" alt="TypeScript" title="TypeScript">&nbsp;<img src="assets/icons/javascript.svg" width="43" height="43" alt="JavaScript" title="JavaScript">&nbsp;<img src="assets/icons/react.svg" width="43" height="43" alt="React" title="React"><br>
+<img src="assets/icons/angular.svg" width="43" height="43" alt="Angular" title="Angular">&nbsp;<img src="assets/icons/html.svg" width="43" height="43" alt="HTML5" title="HTML5">&nbsp;<img src="assets/icons/css.svg" width="43" height="43" alt="CSS3" title="CSS3">&nbsp;<img src="assets/icons/vite.svg" width="43" height="43" alt="Vite" title="Vite"></p>
 
 **Vue 3 · TypeScript · JavaScript · React · Angular · HTML5 · CSS3 · Vite**
 
 <sub>Pinia · CoreUI · diseño responsive</sub>
 
+</td>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/backend.png"><img src="assets/motion/backend.gif" alt="Servicios y arquitectura" width="100%"></picture>
+
 ### Backend & APIs
-<p><img src="assets/icons/python.svg" width="54" height="54" alt="Python" title="Python">&nbsp;<img src="assets/icons/fastapi.svg" width="54" height="54" alt="FastAPI" title="FastAPI">&nbsp;<img src="assets/icons/node.svg" width="54" height="54" alt="Node.js" title="Node.js">&nbsp;<img src="assets/icons/express.svg" width="54" height="54" alt="Express" title="Express">&nbsp;<img src="assets/icons/php.svg" width="54" height="54" alt="PHP" title="PHP">&nbsp;<img src="assets/icons/laravel.svg" width="54" height="54" alt="Laravel" title="Laravel">&nbsp;<img src="assets/icons/flask.svg" width="54" height="54" alt="Flask" title="Flask">&nbsp;<img src="assets/icons/java.svg" width="54" height="54" alt="Java" title="Java"></p>
+
+<p><img src="assets/icons/python.svg" width="43" height="43" alt="Python" title="Python">&nbsp;<img src="assets/icons/fastapi.svg" width="43" height="43" alt="FastAPI" title="FastAPI">&nbsp;<img src="assets/icons/node.svg" width="43" height="43" alt="Node.js" title="Node.js">&nbsp;<img src="assets/icons/express.svg" width="43" height="43" alt="Express" title="Express"><br>
+<img src="assets/icons/php.svg" width="43" height="43" alt="PHP" title="PHP">&nbsp;<img src="assets/icons/laravel.svg" width="43" height="43" alt="Laravel" title="Laravel">&nbsp;<img src="assets/icons/flask.svg" width="43" height="43" alt="Flask" title="Flask">&nbsp;<img src="assets/icons/java.svg" width="43" height="43" alt="Java" title="Java"></p>
 
 **Python · FastAPI · Node.js · Express · PHP · Laravel · Flask · Java**
 
 <sub>REST · MVC · JWT · integración de servicios</sub>
 
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/data.png"><img src="assets/motion/data.gif" alt="Persistencia e infraestructura" width="100%"></picture>
+
 ### Infraestructura & datos
-<p><img src="assets/icons/postgresql.svg" width="54" height="54" alt="PostgreSQL" title="PostgreSQL">&nbsp;<img src="assets/icons/mysql.svg" width="54" height="54" alt="MySQL" title="MySQL">&nbsp;<img src="assets/icons/docker.svg" width="54" height="54" alt="Docker" title="Docker">&nbsp;<img src="assets/icons/git.svg" width="54" height="54" alt="Git" title="Git">&nbsp;<img src="assets/icons/github.svg" width="54" height="54" alt="GitHub" title="GitHub">&nbsp;<img src="assets/icons/actions.svg" width="54" height="54" alt="GitHub Actions" title="GitHub Actions"></p>
+
+<p><img src="assets/icons/postgresql.svg" width="43" height="43" alt="PostgreSQL" title="PostgreSQL">&nbsp;<img src="assets/icons/mysql.svg" width="43" height="43" alt="MySQL" title="MySQL">&nbsp;<img src="assets/icons/docker.svg" width="43" height="43" alt="Docker" title="Docker">&nbsp;<img src="assets/icons/git.svg" width="43" height="43" alt="Git" title="Git"><br>
+<img src="assets/icons/github.svg" width="43" height="43" alt="GitHub" title="GitHub">&nbsp;<img src="assets/icons/actions.svg" width="43" height="43" alt="GitHub Actions" title="GitHub Actions"></p>
 
 **PostgreSQL · MySQL · Docker · Git · GitHub · GitHub Actions**
 
 <sub>Docker Hub · Portainer · Oracle · SQL Server</sub>
 
+</td>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/analytics.png"><img src="assets/motion/analytics.gif" alt="Experimentación académica" width="100%"></picture>
+
 ### IA & analítica
-<p><img src="assets/icons/tensorflow.svg" width="54" height="54" alt="TensorFlow" title="TensorFlow">&nbsp;<img src="assets/icons/opencv.svg" width="54" height="54" alt="OpenCV" title="OpenCV">&nbsp;<img src="assets/icons/sklearn.svg" width="54" height="54" alt="scikit-learn" title="scikit-learn">&nbsp;<img src="assets/icons/python.svg" width="54" height="54" alt="Python" title="Python"></p>
+
+<p><img src="assets/icons/tensorflow.svg" width="43" height="43" alt="TensorFlow" title="TensorFlow">&nbsp;<img src="assets/icons/opencv.svg" width="43" height="43" alt="OpenCV" title="OpenCV">&nbsp;<img src="assets/icons/sklearn.svg" width="43" height="43" alt="scikit-learn" title="scikit-learn">&nbsp;<img src="assets/icons/python.svg" width="43" height="43" alt="Python" title="Python"></p>
 
 **TensorFlow · OpenCV · scikit-learn · Python**
 
 <sub>NumPy · pandas · clasificación, regresión y análisis de imágenes</sub>
+
+</td>
+</tr>
+</table>
 
 <sub>Stack basado en mi CV y proyectos; algunas herramientas corresponden a formación y experimentación académica.</sub>
 
@@ -217,5 +253,6 @@ Me interesan especialmente los proyectos que integren **desarrollo full stack, e
 
 [Conversemos en LinkedIn](https://www.linkedin.com/in/oscar-luis-luj%C3%A1n-nacho-097184344/) · [Repositorios](https://github.com/OscarLuisLujan?tab=repositories)
 
+<!-- Tarjetas nativas HTML/Markdown; acentos raster GIF/PNG y carrusel producidos por scripts/profile_motion.py. -->
 <!-- Iconos: Skill Icons (tandpfun), adaptados en SVG a la paleta #380A85. MIT: assets/SKILL-ICONS-LICENSE.txt -->
 
