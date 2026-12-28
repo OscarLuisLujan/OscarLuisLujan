@@ -6,7 +6,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#c4c2cf}.strong{fill:#f4efff;fo
 @media(prefers-reduced-motion:reduce){.bar,.value,.segment,.cell{animation:none!important}}
 </style>
 <rect class="panel" x=".5" y=".5" width="919" height="131" rx="9"/>
-<text class="muted" x="13" y="19" font-size="12">Dic 2026 · 226 contribuciones</text>
+<text class="muted" x="13" y="19" font-size="12">Dic 2026 · 228 contribuciones</text>
 <g class="cell" style="animation-delay:0.00s"><title>1 · 0 contribuciones</title><rect x="13" y="31" width="50" height="26" rx="4" fill="#211831" stroke="#55416f"/><text x="38" y="48" font-size="12" text-anchor="middle" style="fill:#fff">1</text></g>
 <g class="cell" style="animation-delay:0.02s"><title>2 · 0 contribuciones</title><rect x="69" y="31" width="50" height="26" rx="4" fill="#211831" stroke="#55416f"/><text x="94" y="48" font-size="12" text-anchor="middle" style="fill:#fff">2</text></g>
 <g class="cell" style="animation-delay:0.04s"><title>3 · 0 contribuciones</title><rect x="125" y="31" width="50" height="26" rx="4" fill="#211831" stroke="#55416f"/><text x="150" y="48" font-size="12" text-anchor="middle" style="fill:#fff">3</text></g>
@@ -34,7 +34,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#c4c2cf}.strong{fill:#f4efff;fo
 <g class="cell" style="animation-delay:0.48s"><title>25 · 0 contribuciones</title><rect x="461" y="63" width="50" height="26" rx="4" fill="#211831" stroke="#55416f"/><text x="486" y="80" font-size="12" text-anchor="middle" style="fill:#fff">25</text></g>
 <g class="cell" style="animation-delay:0.50s"><title>26 · 0 contribuciones</title><rect x="517" y="63" width="50" height="26" rx="4" fill="#211831" stroke="#55416f"/><text x="542" y="80" font-size="12" text-anchor="middle" style="fill:#fff">26</text></g>
 <g class="cell" style="animation-delay:0.52s"><title>27 · 0 contribuciones</title><rect x="573" y="63" width="50" height="26" rx="4" fill="#211831" stroke="#55416f"/><text x="598" y="80" font-size="12" text-anchor="middle" style="fill:#fff">27</text></g>
-<g class="cell" style="animation-delay:0.54s"><title>28 · 14 contribuciones</title><rect x="629" y="63" width="50" height="26" rx="4" fill="#5B21B6" stroke="#55416f"/><text x="654" y="80" font-size="12" text-anchor="middle" style="fill:#fff">28</text></g>
+<g class="cell" style="animation-delay:0.54s"><title>28 · 16 contribuciones</title><rect x="629" y="63" width="50" height="26" rx="4" fill="#5B21B6" stroke="#55416f"/><text x="654" y="80" font-size="12" text-anchor="middle" style="fill:#fff">28</text></g>
 <g class="cell future" style="animation-delay:0.56s"><title>29 · Día futuro</title><rect x="685" y="63" width="50" height="26" rx="4" fill="#211831" stroke="#55416f"/><text x="710" y="80" font-size="12" text-anchor="middle" style="fill:#fff">29</text></g>
 <g class="cell future" style="animation-delay:0.58s"><title>30 · Día futuro</title><rect x="741" y="63" width="50" height="26" rx="4" fill="#211831" stroke="#55416f"/><text x="766" y="80" font-size="12" text-anchor="middle" style="fill:#fff">30</text></g>
 <g class="cell future" style="animation-delay:0.60s"><title>31 · Día futuro</title><rect x="797" y="63" width="50" height="26" rx="4" fill="#211831" stroke="#55416f"/><text x="822" y="80" font-size="12" text-anchor="middle" style="fill:#fff">31</text></g>

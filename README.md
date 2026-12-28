@@ -240,7 +240,7 @@ Me interesan especialmente los proyectos que integren **desarrollo full stack, e
 <!-- stats:start -->
 | Contribuciones · 12 meses | Días activos | Repositorios públicos |
 | :---: | :---: | :---: |
-| **258** | **13** | **7** |
+| **260** | **13** | **7** |
 
 <sub>Datos públicos de GitHub · 28/12/2026</sub>
 <!-- stats:end -->
