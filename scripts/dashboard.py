@@ -8,6 +8,7 @@ import os
 from pathlib import Path
 import urllib.request
 from xml.sax.saxutils import escape
+from bi_charts import write_charts
 
 USER = "OscarLuisLujan"
 ROOT = Path(__file__).resolve().parents[1]
@@ -95,9 +96,10 @@ if __name__=="__main__":
     parser=argparse.ArgumentParser()
     parser.add_argument("--snapshot",action="store_true",help="Use verified initial snapshot")
     args=parser.parse_args()
-    data=initial() if args.snapshot else gather()
+    data=json.loads((ROOT/"docs"/"data.json").read_text(encoding="utf-8")) if args.snapshot else gather()
     assert sum(data["daily"].values())==data["total"], "Calendar total mismatch"
     (ROOT/"assets"/"activity.svg").write_text(render(data),encoding="utf-8")
+    write_charts(data, ROOT)
     (ROOT/"docs").mkdir(exist_ok=True)
     (ROOT/"docs"/"data.json").write_text(json.dumps(data,ensure_ascii=False,sort_keys=True,indent=2)+"\n",encoding="utf-8")
     update_readme(data)

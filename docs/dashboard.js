@@ -1,7 +1,7 @@
 'use strict';
 const $=s=>document.querySelector(s);
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
-const colors=['#380A85','#7845D2','#AC85F5','#CBB0F8','#65449E','#D7C4F4'];
+const colors=['#7C3AED','#A78BFA','#C4B5FD','#5B21B6','#D8B4FE','#9365C8'];
 const fmt=new Intl.NumberFormat('es-BO'),monthName=new Intl.DateTimeFormat('es-BO',{month:'long',year:'numeric',timeZone:'UTC'}),shortMonth=new Intl.DateTimeFormat('es-BO',{month:'short',timeZone:'UTC'});
 let data=null,period=12,selected=null,selectedLanguage=null;
 function element(tag,cls,text){let e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e}
@@ -22,7 +22,7 @@ function render(){
  monthKeys.forEach((m,i)=>{
   const btn=element('button','month');const n=totals[m];
   btn.type='button';btn.setAttribute('aria-pressed',String(selected===m));btn.setAttribute('aria-label',monthName.format(monthDate(m))+': '+n+' contribuciones');btn.title=monthName.format(monthDate(m))+': '+fmt.format(n)+' contribuciones';
-  btn.style.setProperty('--h',Math.max(1.5,n/peak*205)+'px');btn.style.setProperty('--delay',i*0.04+'s');
+  btn.style.setProperty('--share',n/peak);btn.style.setProperty('--delay',i*0.04+'s');
   btn.append(element('span','value',n?fmt.format(n):'0'),element('span','column'),element('span','label',shortMonth.format(monthDate(m)).replace('.','')));
   btn.addEventListener('click',()=>{selected=selected===m?null:m;render();chart.querySelectorAll('button')[i]?.focus()});
   chart.append(btn);
@@ -46,10 +46,11 @@ function renderDays(m){
 function renderLanguages(){
  const langs=Object.entries(data.languages).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])),total=langs.reduce((s,[,n])=>s+n,0);
  let start=0,stops=[];const list=$('#languages');list.replaceChildren();$('#lang-total').textContent=total;
- langs.forEach(([name,n],i)=>{const percent=total?n/total*100:0,end=start+percent,col=colors[i%colors.length];stops.push(col+' '+start+'% '+end+'%');start=end;
+ langs.forEach(([name,n],i)=>{const percent=total?n/total*100:0,end=start+percent,col=colors[i%colors.length];stops.push((selectedLanguage&&selectedLanguage!==name?'#392a50':col)+' '+start+'% '+end+'%');start=end;
   const b=element('button','lang');b.type='button';b.style.setProperty('--color',col);b.setAttribute('aria-pressed',String(selectedLanguage===name));b.append(element('i'),element('span','',name),element('strong','',fmt.format(percent.toFixed(1))+'%'));
   b.addEventListener('click',()=>{selectedLanguage=selectedLanguage===name?null:name;renderLanguages();list.querySelectorAll('button')[i]?.focus()});list.append(b)
  });
+ $('#lang-total').textContent=selectedLanguage?(langs.find(([name])=>name===selectedLanguage)?.[1]??total):total;
  $('#donut').style.background=stops.length?'conic-gradient('+stops.join(',')+')':'var(--soft)';
  if(selectedLanguage){let entry=langs.find(([name])=>name===selectedLanguage);$('#lang-detail').textContent=entry?entry[0]+': '+entry[1]+' de '+total+' repositorios de código propio.':'Selecciona un lenguaje.'}
  else $('#lang-detail').textContent='Selecciona un lenguaje para ver su participación.';

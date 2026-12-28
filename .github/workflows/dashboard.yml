@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - 'scripts/dashboard.py'
+      - 'scripts/bi_charts.py'
       - '.github/workflows/dashboard.yml'
 
 permissions:
@@ -31,7 +32,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/activity.svg docs/data.json README.md
+          git add assets/activity.svg assets/bi-monthly.svg assets/bi-languages.svg assets/bi-calendar.svg docs/data.json README.md
           if ! git diff --cached --quiet; then
             git commit -m 'chore: actualizar dashboard de perfil'
             git push
