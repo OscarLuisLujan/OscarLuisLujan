@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none"><title>CSS3</title><style>.mark{transform-origin:128px 128px;animation:float 5.2s ease-in-out 0.00s infinite both} @keyframes float{0%,100%{transform:translateY(0) scale(.92)}50%{transform:translateY(-5px) scale(.98)}} @media(prefers-reduced-motion:reduce){.mark{animation:none;transform:scale(.94)}} </style><g class="mark"><path d="M21 8H235L215 226 128 250 41 226Z" fill="#380A85" stroke="#9468D5" stroke-width="2"/><path d="M128 26H214L197 209 128 230Z" fill="#7641B9"/><g transform="translate(25.6 23) scale(.8)">
+
+<path d="M53.7527 102.651L56.6155 134.593H128.096V102.651H53.7527Z" fill="#EBEBEB"/>
+<path d="M128.095 38H127.985H48L50.9036 69.9423H128.095V38Z" fill="#EBEBEB"/>
+<path d="M128.095 218.841V185.608L127.955 185.645L92.3813 176.04L90.1072 150.564H72.821H58.0425L62.5175 200.718L127.948 218.882L128.095 218.841Z" fill="#EBEBEB"/>
+<path d="M167.318 134.593L163.61 176.019L127.985 185.635V218.866L193.468 200.718L193.948 195.321L201.454 111.229L202.233 102.651L208 38H127.985V69.9423H172.994L170.088 102.651H127.985V134.593H167.318Z" fill="white"/>
+</g></g></svg>

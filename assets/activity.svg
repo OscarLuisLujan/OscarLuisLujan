@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 225" width="920" height="225" role="img" aria-label="Contribuciones mensuales">
+<title>Contribuciones por mes, datos de GitHub</title>
+<defs><linearGradient id="bar" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#380A85"/><stop offset="1" stop-color="#A77DF2"/></linearGradient></defs>
+    <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#625B70}.heading{font-weight:700;fill:#380A85}.bar{transform-origin:center bottom;transform-box:fill-box;animation:grow 1.6s cubic-bezier(.2,.8,.2,1) both}.val{font-weight:700;fill:#380A85;animation:appear 1.5s ease both}
+    @keyframes grow{from{transform:scaleY(.015);opacity:.4}to{transform:scaleY(1);opacity:1}}
+    @keyframes appear{0%,60%{opacity:0}100%{opacity:1}}
+    @media(prefers-color-scheme:dark){text{fill:#C9BEDC}.heading,.val{fill:#C5A6FF}}
+    @media(prefers-reduced-motion:reduce){.bar,.val{animation:none}}
+    </style>
+    <text class="heading" x="22" y="24" font-size="17">Contribuciones / mes</text>
+    <path d="M22 176H899M22 136H899M22 96H899M22 56H899" stroke="#9C78CD" stroke-opacity=".25" stroke-dasharray="3 5"/>
+    
+<rect x="37.0" y="173.0" width="42" height="3.0" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.00s"/>
+<text class="val" x="58.0" y="166.0" text-anchor="middle" font-size="12">1</text>
+<text x="58.0" y="197" text-anchor="middle" font-size="12">Ene</text>
+<rect x="109.5" y="172.8" width="42" height="3.2" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.06s"/>
+<text class="val" x="130.5" y="165.8" text-anchor="middle" font-size="12">6</text>
+<text x="130.5" y="197" text-anchor="middle" font-size="12">Feb</text>
+<rect x="182.0" y="176.0" width="42" height="1.0" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.11s"/>
+<text x="203.0" y="197" text-anchor="middle" font-size="12">Mar</text>
+<rect x="254.5" y="176.0" width="42" height="1.0" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.17s"/>
+<text x="275.5" y="197" text-anchor="middle" font-size="12">Abr</text>
+<rect x="327.0" y="169.6" width="42" height="6.4" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.22s"/>
+<text class="val" x="348.0" y="162.6" text-anchor="middle" font-size="12">12</text>
+<text x="348.0" y="197" text-anchor="middle" font-size="12">May</text>
+<rect x="399.5" y="169.0" width="42" height="7.0" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.28s"/>
+<text class="val" x="420.5" y="162.0" text-anchor="middle" font-size="12">13</text>
+<text x="420.5" y="197" text-anchor="middle" font-size="12">Jun</text>
+<rect x="472.0" y="176.0" width="42" height="1.0" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.33s"/>
+<text x="493.0" y="197" text-anchor="middle" font-size="12">Jul</text>
+<rect x="544.5" y="176.0" width="42" height="1.0" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.39s"/>
+<text x="565.5" y="197" text-anchor="middle" font-size="12">Ago</text>
+<rect x="617.0" y="176.0" width="42" height="1.0" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.44s"/>
+<text x="638.0" y="197" text-anchor="middle" font-size="12">Sep</text>
+<rect x="689.5" y="176.0" width="42" height="1.0" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.49s"/>
+<text x="710.5" y="197" text-anchor="middle" font-size="12">Oct</text>
+<rect x="762.0" y="176.0" width="42" height="1.0" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.55s"/>
+<text x="783.0" y="197" text-anchor="middle" font-size="12">Nov</text>
+<rect x="834.5" y="56.0" width="42" height="120.0" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.60s"/>
+<text class="val" x="855.5" y="49.0" text-anchor="middle" font-size="12">224</text>
+<text x="855.5" y="197" text-anchor="middle" font-size="12">Dic</text>
+<text x="22" y="218" font-size="10">Fuente: GitHub · últimos 12 meses calendario</text></svg>

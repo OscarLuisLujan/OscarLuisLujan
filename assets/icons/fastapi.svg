@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none"><title>FastAPI</title><style>.mark{transform-origin:128px 128px;animation:float 5.2s ease-in-out 0.69s infinite both} @keyframes float{0%,100%{transform:translateY(0) scale(.92)}50%{transform:translateY(-5px) scale(.98)}} @media(prefers-reduced-motion:reduce){.mark{animation:none;transform:scale(.94)}} @media(prefers-color-scheme:dark){[fill="#380A85"]{fill:#A47AF0}[stroke="#380A85"]{stroke:#A47AF0}[stop-color="#380A85"]{stop-color:#9468DC}}</style><g class="mark">
+
+<path d="M127.5 41C79.743 41 41 79.743 41 127.5C41 175.257 79.743 214 127.5 214C175.257 214 214 175.257 214 127.5C214 79.743 175.257 41 127.5 41ZM122.993 196.839V142.581H92.8306L136.167 58.1615V112.419H165.203L122.993 196.839Z" fill="#8350D0"/>
+</g></svg>

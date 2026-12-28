@@ -47,72 +47,57 @@ def initial():
             "daily":{"2026-01-28":1,"2026-02-12":6,"2026-05-17":2,"2026-05-19":4,"2026-05-20":2,"2026-05-22":4,"2026-06-01":1,"2026-06-04":3,"2026-06-05":1,"2026-06-13":8,"2026-12-08":90,"2026-12-09":122,"2026-12-28":12},
             "languages":{"TypeScript":2,"JavaScript":2,"Vue":1,"Python":1}}
 def render(data):
-    day=dt.date.fromisoformat(data["date"])
-    months=[( (day.year*12+day.month-1-i)//12, (day.year*12+day.month-1-i)%12+1 ) for i in range(11,-1,-1)]
-    monthly=collections.Counter()
-    for k, count in data["daily"].items():
-        d=dt.date.fromisoformat(k)
-        monthly[d.year,d.month]+=count
-    totals=[monthly[m] for m in months]
-    active=sum(n>0 for n in data["daily"].values())
-    langs=sorted(data["languages"].items(),key=lambda x:(-x[1],x[0]))
-    count=sum(v for _,v in langs)
-    out=['<svg xmlns="http://www.w3.org/2000/svg" width="960" height="438" viewBox="0 0 960 438" role="img" aria-label="Dashboard de actividad pública de GitHub">']
-    out.append(f'<title>{data["total"]} contribuciones en el calendario de GitHub, {active} días activos, {data["repos"]} repositorios públicos. Datos al {data["date"]}.</title>')
-    out.append('''<defs>
-    <linearGradient id="dashboard" x2="1" y2="1"><stop stop-color="#180E35"/><stop offset="1" stop-color="#391B67"/></linearGradient>
-    <linearGradient id="metric" x2="1" y2="1"><stop stop-color="#502A90"/><stop offset="1" stop-color="#382061"/></linearGradient>
-    <linearGradient id="bar" x2="0" y2="1"><stop stop-color="#E5C6FF"/><stop offset="1" stop-color="#9369DC"/></linearGradient>
-    </defs>
-    <style>.bar{transform-box:fill-box;transform-origin:center bottom;animation:rise .85s ease-out both}@keyframes rise{from{transform:scaleY(.02);opacity:.4}to{transform:scaleY(1);opacity:1}}@media(prefers-reduced-motion:reduce){.bar{animation:none}}</style>
-    <rect width="960" height="438" rx="18" fill="url(#dashboard)"/>
-    <g font-family="Arial, Helvetica, sans-serif">
-    <text x="25" y="33" fill="#F4E9FF" font-size="20" font-weight="700">Actividad en GitHub</text>
-    <circle cx="719" cy="27" r="4" fill="#AEEFD2"/>''')
-    out.append(f'<text x="733" y="32" fill="#D9C7F7" font-size="13">Al {day.day:02d}/{day.month:02d}/{day.year}</text>')
-    for i,(val,name,sub) in enumerate([(data["total"],"Contribuciones","Últimos 12 meses"),(active,"Días activos","En el calendario"),(data["repos"],"Repositorios públicos","Propios, incluido perfil")]):
-        x=24+i*308
-        out.append(f'<rect x="{x}" y="49" width="296" height="101" rx="12" fill="url(#metric)" stroke="#A57DDD" stroke-opacity=".35"/>'
-                   f'<text x="{x+17}" y="76" font-size="15" font-weight="600" fill="#E4D3FF">{name}</text>'
-                   f'<text x="{x+17}" y="119" font-size="40" font-weight="800" fill="#FFFFFF">{val}</text>'
-                   f'<text x="{x+17}" y="138" font-size="12" fill="#DCCBF5">{sub}</text>')
-    out.append('''<rect x="24" y="165" width="574" height="240" rx="12" fill="#251747" stroke="#9369DC" stroke-opacity=".32"/>
-    <rect x="610" y="165" width="326" height="240" rx="12" fill="#251747" stroke="#9369DC" stroke-opacity=".32"/>
-    <text x="42" y="193" font-weight="700" font-size="18" fill="#F5EFFF">Contribuciones por mes</text><text x="42" y="212" font-size="12" fill="#C9B7E7">12 meses calendario · conteo real</text>
-    <text x="629" y="193" font-size="18" font-weight="700" fill="#F5EFFF">Lenguaje principal</text><text x="629" y="212" font-size="12" fill="#C9B7E7">Por repositorio de código propio</text>''')
-    mx=max(max(totals),1)
-    for i in range(4):
-        y=226+i*43
-        out.append(f'<path d="M48 {y}H575" stroke="#F0DFFF" stroke-opacity=".11" stroke-dasharray="3 5"/>')
-    for i,(m,v) in enumerate(zip(months,totals)):
-        x=55+i*43.4
-        h=0 if v==0 else max(3,v/mx*119)
-        y=355-h
-        out.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="25" height="{max(h,1):.1f}" rx="4" fill="{"url(#bar)" if v else "#50406D"}" class="bar"/>')
+    end=dt.date.fromisoformat(data["date"])
+    months=[((end.year*12+end.month-1-i)//12,(end.year*12+end.month-1-i)%12+1) for i in range(11,-1,-1)]
+    counts=collections.Counter()
+    for d,n in data["daily"].items():
+        day=dt.date.fromisoformat(d)
+        counts[day.year,day.month]+=n
+    values=[counts[m] for m in months]
+    maximum=max(max(values),1)
+    out=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 225" width="920" height="225" role="img" aria-label="Contribuciones mensuales">','<title>Contribuciones por mes, datos de GitHub</title>','''<defs><linearGradient id="bar" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#380A85"/><stop offset="1" stop-color="#A77DF2"/></linearGradient></defs>
+    <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#625B70}.heading{font-weight:700;fill:#380A85}.bar{transform-origin:center bottom;transform-box:fill-box;animation:grow 1.6s cubic-bezier(.2,.8,.2,1) both}.val{font-weight:700;fill:#380A85;animation:appear 1.5s ease both}
+    @keyframes grow{from{transform:scaleY(.015);opacity:.4}to{transform:scaleY(1);opacity:1}}
+    @keyframes appear{0%,60%{opacity:0}100%{opacity:1}}
+    @media(prefers-color-scheme:dark){text{fill:#C9BEDC}.heading,.val{fill:#C5A6FF}}
+    @media(prefers-reduced-motion:reduce){.bar,.val{animation:none}}
+    </style>
+    <text class="heading" x="22" y="24" font-size="17">Contribuciones / mes</text>
+    <path d="M22 176H899M22 136H899M22 96H899M22 56H899" stroke="#9C78CD" stroke-opacity=".25" stroke-dasharray="3 5"/>
+    ''']
+    for i,(month,v) in enumerate(zip(months,values)):
+        x=37+i*72.5
+        h=0 if not v else max(3,v/maximum*120)
+        out.append(f'<rect x="{x:.1f}" y="{176-h:.1f}" width="42" height="{max(1,h):.1f}" rx="4" fill="url(#bar)" class="bar" style="animation-delay:{i*0.055:.2f}s"/>')
         if v:
-            out.append(f'<text x="{x+12.5:.1f}" y="{y-7:.1f}" font-size="12" fill="#F9EEFF" font-weight="700" text-anchor="middle">{v}</text>')
-        out.append(f'<text x="{x+12.5:.1f}" y="378" font-size="11.5" fill="#CDBBEF" text-anchor="middle">{MONTHS[m[1]-1]}</text>')
-    # Show up to four most frequent languages and combine any remainder.
-    top=langs[:4]
-    if len(langs)>4:
-        top=langs[:3]+[("Otros",sum(v for _,v in langs[3:]))]
-    for i,(lang,v) in enumerate(top):
-        y=238+i*37
-        col=COLORS.get(lang,"#D3B3FF")
-        out.append(f'<text x="629" y="{y}" font-size="14" fill="#F7F1FF">{escape(lang)}</text>'
-                   f'<text x="916" y="{y}" text-anchor="end" fill="#E5D5FF" font-size="13" font-weight="700">{v} / {count}</text>'
-                   f'<rect x="629" y="{y+7}" width="287" height="7" rx="3.5" fill="#4A376E"/>'
-                   f'<rect x="629" y="{y+7}" width="{287*v/max(count,1):.1f}" height="7" rx="3.5" fill="{col}"/>')
-    if not top:
-        out.append('<text x="629" y="255" font-size="13" fill="#CDBBEF">Sin repositorios con lenguaje identificado.</text>')
-    out.append('<text x="25" y="424" font-size="11" fill="#CDBBEF">Fuente: GitHub · Calendario de contribuciones y repositorios públicos. Lenguaje principal no equivale a dominio.</text></g></svg>')
+            out.append(f'<text class="val" x="{x+21:.1f}" y="{169-h:.1f}" text-anchor="middle" font-size="12">{v}</text>')
+        out.append(f'<text x="{x+21:.1f}" y="197" text-anchor="middle" font-size="12">{MONTHS[month[1]-1]}</text>')
+    out.append('<text x="22" y="218" font-size="10">Fuente: GitHub · últimos 12 meses calendario</text></svg>')
     return "\n".join(out)+"\n"
+def update_readme(data):
+    import re
+    target=ROOT/"README.md"
+    text=target.read_text(encoding="utf-8")
+    end=dt.date.fromisoformat(data["date"])
+    active=sum(n>0 for n in data["daily"].values())
+    block=f"""<!-- stats:start -->
+| Contribuciones · 12 meses | Días activos | Repositorios públicos |
+| :---: | :---: | :---: |
+| **{data["total"]}** | **{active}** | **{data["repos"]}** |
+
+<sub>Datos públicos de GitHub · {end:%d/%m/%Y}</sub>
+<!-- stats:end -->"""
+    new, n=re.subn(r"<!-- stats:start -->.*?<!-- stats:end -->",lambda _:block,text,flags=re.S)
+    if n!=1: raise RuntimeError("No se encontró el único bloque de estadísticas")
+    target.write_text(new,encoding="utf-8")
 if __name__=="__main__":
     parser=argparse.ArgumentParser()
-    parser.add_argument("--snapshot",action="store_true",help="Use the verified initial snapshot")
+    parser.add_argument("--snapshot",action="store_true",help="Use verified initial snapshot")
     args=parser.parse_args()
     data=initial() if args.snapshot else gather()
     assert sum(data["daily"].values())==data["total"], "Calendar total mismatch"
-    target=ROOT/"assets"/"dashboard.svg"
-    target.parent.mkdir(parents=True,exist_ok=True)
-    target.write_text(render(data),encoding="utf-8")
+    (ROOT/"assets"/"activity.svg").write_text(render(data),encoding="utf-8")
+    (ROOT/"docs").mkdir(exist_ok=True)
+    (ROOT/"docs"/"data.json").write_text(json.dumps(data,ensure_ascii=False,sort_keys=True,indent=2)+"\n",encoding="utf-8")
+    update_readme(data)
