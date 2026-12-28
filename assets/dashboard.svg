@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="438" viewBox="0 0 960 438" role="img" aria-label="Dashboard de actividad pública de GitHub">
+<title>256 contribuciones en el calendario de GitHub, 13 días activos, 7 repositorios públicos. Datos al 2026-12-28.</title>
+<defs>
+    <linearGradient id="dashboard" x2="1" y2="1"><stop stop-color="#180E35"/><stop offset="1" stop-color="#391B67"/></linearGradient>
+    <linearGradient id="metric" x2="1" y2="1"><stop stop-color="#502A90"/><stop offset="1" stop-color="#382061"/></linearGradient>
+    <linearGradient id="bar" x2="0" y2="1"><stop stop-color="#E5C6FF"/><stop offset="1" stop-color="#9369DC"/></linearGradient>
+    </defs>
+    <style>.bar{transform-box:fill-box;transform-origin:center bottom;animation:rise .85s ease-out both}@keyframes rise{from{transform:scaleY(.02);opacity:.4}to{transform:scaleY(1);opacity:1}}@media(prefers-reduced-motion:reduce){.bar{animation:none}}</style>
+    <rect width="960" height="438" rx="18" fill="url(#dashboard)"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+    <text x="25" y="33" fill="#F4E9FF" font-size="20" font-weight="700">Actividad en GitHub</text>
+    <circle cx="719" cy="27" r="4" fill="#AEEFD2"/>
+<text x="733" y="32" fill="#D9C7F7" font-size="13">Al 28/12/2026</text>
+<rect x="24" y="49" width="296" height="101" rx="12" fill="url(#metric)" stroke="#A57DDD" stroke-opacity=".35"/><text x="41" y="76" font-size="15" font-weight="600" fill="#E4D3FF">Contribuciones</text><text x="41" y="119" font-size="40" font-weight="800" fill="#FFFFFF">256</text><text x="41" y="138" font-size="12" fill="#DCCBF5">Últimos 12 meses</text>
+<rect x="332" y="49" width="296" height="101" rx="12" fill="url(#metric)" stroke="#A57DDD" stroke-opacity=".35"/><text x="349" y="76" font-size="15" font-weight="600" fill="#E4D3FF">Días activos</text><text x="349" y="119" font-size="40" font-weight="800" fill="#FFFFFF">13</text><text x="349" y="138" font-size="12" fill="#DCCBF5">En el calendario</text>
+<rect x="640" y="49" width="296" height="101" rx="12" fill="url(#metric)" stroke="#A57DDD" stroke-opacity=".35"/><text x="657" y="76" font-size="15" font-weight="600" fill="#E4D3FF">Repositorios públicos</text><text x="657" y="119" font-size="40" font-weight="800" fill="#FFFFFF">7</text><text x="657" y="138" font-size="12" fill="#DCCBF5">Propios, incluido perfil</text>
+<rect x="24" y="165" width="574" height="240" rx="12" fill="#251747" stroke="#9369DC" stroke-opacity=".32"/>
+    <rect x="610" y="165" width="326" height="240" rx="12" fill="#251747" stroke="#9369DC" stroke-opacity=".32"/>
+    <text x="42" y="193" font-weight="700" font-size="18" fill="#F5EFFF">Contribuciones por mes</text><text x="42" y="212" font-size="12" fill="#C9B7E7">12 meses calendario · conteo real</text>
+    <text x="629" y="193" font-size="18" font-weight="700" fill="#F5EFFF">Lenguaje principal</text><text x="629" y="212" font-size="12" fill="#C9B7E7">Por repositorio de código propio</text>
+<path d="M48 226H575" stroke="#F0DFFF" stroke-opacity=".11" stroke-dasharray="3 5"/>
+<path d="M48 269H575" stroke="#F0DFFF" stroke-opacity=".11" stroke-dasharray="3 5"/>
+<path d="M48 312H575" stroke="#F0DFFF" stroke-opacity=".11" stroke-dasharray="3 5"/>
+<path d="M48 355H575" stroke="#F0DFFF" stroke-opacity=".11" stroke-dasharray="3 5"/>
+<rect x="55.0" y="352.0" width="25" height="3.0" rx="4" fill="url(#bar)" class="bar"/>
+<text x="67.5" y="345.0" font-size="12" fill="#F9EEFF" font-weight="700" text-anchor="middle">1</text>
+<text x="67.5" y="378" font-size="11.5" fill="#CDBBEF" text-anchor="middle">Ene</text>
+<rect x="98.4" y="351.8" width="25" height="3.2" rx="4" fill="url(#bar)" class="bar"/>
+<text x="110.9" y="344.8" font-size="12" fill="#F9EEFF" font-weight="700" text-anchor="middle">6</text>
+<text x="110.9" y="378" font-size="11.5" fill="#CDBBEF" text-anchor="middle">Feb</text>
+<rect x="141.8" y="355.0" width="25" height="1.0" rx="4" fill="#50406D" class="bar"/>
+<text x="154.3" y="378" font-size="11.5" fill="#CDBBEF" text-anchor="middle">Mar</text>
+<rect x="185.2" y="355.0" width="25" height="1.0" rx="4" fill="#50406D" class="bar"/>
+<text x="197.7" y="378" font-size="11.5" fill="#CDBBEF" text-anchor="middle">Abr</text>
+<rect x="228.6" y="348.6" width="25" height="6.4" rx="4" fill="url(#bar)" class="bar"/>
+<text x="241.1" y="341.6" font-size="12" fill="#F9EEFF" font-weight="700" text-anchor="middle">12</text>
+<text x="241.1" y="378" font-size="11.5" fill="#CDBBEF" text-anchor="middle">May</text>
+<rect x="272.0" y="348.1" width="25" height="6.9" rx="4" fill="url(#bar)" class="bar"/>
+<text x="284.5" y="341.1" font-size="12" fill="#F9EEFF" font-weight="700" text-anchor="middle">13</text>
+<text x="284.5" y="378" font-size="11.5" fill="#CDBBEF" text-anchor="middle">Jun</text>
+<rect x="315.4" y="355.0" width="25" height="1.0" rx="4" fill="#50406D" class="bar"/>
+<text x="327.9" y="378" font-size="11.5" fill="#CDBBEF" text-anchor="middle">Jul</text>
+<rect x="358.8" y="355.0" width="25" height="1.0" rx="4" fill="#50406D" class="bar"/>
+<text x="371.3" y="378" font-size="11.5" fill="#CDBBEF" text-anchor="middle">Ago</text>
+<rect x="402.2" y="355.0" width="25" height="1.0" rx="4" fill="#50406D" class="bar"/>
+<text x="414.7" y="378" font-size="11.5" fill="#CDBBEF" text-anchor="middle">Sep</text>
+<rect x="445.6" y="355.0" width="25" height="1.0" rx="4" fill="#50406D" class="bar"/>
+<text x="458.1" y="378" font-size="11.5" fill="#CDBBEF" text-anchor="middle">Oct</text>
+<rect x="489.0" y="355.0" width="25" height="1.0" rx="4" fill="#50406D" class="bar"/>
+<text x="501.5" y="378" font-size="11.5" fill="#CDBBEF" text-anchor="middle">Nov</text>
+<rect x="532.4" y="236.0" width="25" height="119.0" rx="4" fill="url(#bar)" class="bar"/>
+<text x="544.9" y="229.0" font-size="12" fill="#F9EEFF" font-weight="700" text-anchor="middle">224</text>
+<text x="544.9" y="378" font-size="11.5" fill="#CDBBEF" text-anchor="middle">Dic</text>
+<text x="629" y="238" font-size="14" fill="#F7F1FF">JavaScript</text><text x="916" y="238" text-anchor="end" fill="#E5D5FF" font-size="13" font-weight="700">2 / 6</text><rect x="629" y="245" width="287" height="7" rx="3.5" fill="#4A376E"/><rect x="629" y="245" width="95.7" height="7" rx="3.5" fill="#EBC9FF"/>
+<text x="629" y="275" font-size="14" fill="#F7F1FF">TypeScript</text><text x="916" y="275" text-anchor="end" fill="#E5D5FF" font-size="13" font-weight="700">2 / 6</text><rect x="629" y="282" width="287" height="7" rx="3.5" fill="#4A376E"/><rect x="629" y="282" width="95.7" height="7" rx="3.5" fill="#C4A6FF"/>
+<text x="629" y="312" font-size="14" fill="#F7F1FF">Python</text><text x="916" y="312" text-anchor="end" fill="#E5D5FF" font-size="13" font-weight="700">1 / 6</text><rect x="629" y="319" width="287" height="7" rx="3.5" fill="#4A376E"/><rect x="629" y="319" width="47.8" height="7" rx="3.5" fill="#9FB9FF"/>
+<text x="629" y="349" font-size="14" fill="#F7F1FF">Vue</text><text x="916" y="349" text-anchor="end" fill="#E5D5FF" font-size="13" font-weight="700">1 / 6</text><rect x="629" y="356" width="287" height="7" rx="3.5" fill="#4A376E"/><rect x="629" y="356" width="47.8" height="7" rx="3.5" fill="#75D5CC"/>
+<text x="25" y="424" font-size="11" fill="#CDBBEF">Fuente: GitHub · Calendario de contribuciones y repositorios públicos. Lenguaje principal no equivale a dominio.</text></g></svg>

@@ -1,109 +1,55 @@
-<!-- Identidad visual basada en el CV de Oscar Luis Luján Nacho: #380A85, #EBE6F3, #625B70. -->
-<div align="center">
-  <img src="assets/portada.png" width="100%" alt="Oscar Luis Luján Nacho — Software Developer. Full Stack, UI & UX y arquitectura de software. UMSA, La Paz, Bolivia." />
-
-  <br>
-
-  <a href="https://www.linkedin.com/in/oscar-luis-luj%C3%A1n-nacho-097184344/"><img alt="LinkedIn — conectar" src="https://img.shields.io/badge/LinkedIn-Conectar-380A85?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/OscarLuisLujan?tab=repositories"><img alt="Ver repositorios de GitHub" src="https://img.shields.io/badge/GitHub-Proyectos-625B70?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <img alt="Abierto a oportunidades de proyecto de grado 2027" src="https://img.shields.io/badge/Proyecto_de_grado-2027-6B43A9?style=for-the-badge" />
-
-  <sub>Desarrollo de software · Diseño de interfaces · Tecnología e investigación aplicada</sub>
-</div>
+<!-- Perfil profesional de Oscar Luis Luján Nacho. Diseño original en SVG, basado en su CV. -->
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Oscar Luis Luján Nacho — Software Developer. Full Stack, UI/UX y arquitectura de software. Disponible para proyecto de grado en 2027. UMSA, La Paz, Bolivia." />
+</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/oscar-luis-luj%C3%A1n-nacho-097184344/"><img alt="Conectar en LinkedIn" src="https://img.shields.io/badge/LinkedIn-380A85?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="#proyectos-destacados"><img alt="Ver proyectos" src="https://img.shields.io/badge/Proyectos-6B43A9?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="#actividad-en-github"><img alt="Ver actividad" src="https://img.shields.io/badge/Actividad-625B70?style=for-the-badge&logo=githubactions&logoColor=white" /></a>
+</p>
 
 ## Sobre mí
 
 Soy **estudiante de Licenciatura en Informática en la Universidad Mayor de San Andrés (UMSA)**, con séptimo semestre concluido. Me enfoco en desarrollo full stack, construcción de interfaces interactivas, UI/UX, arquitectura de software y optimización del rendimiento de aplicaciones.
 
-Cuento con experiencia como pasante en **LASIN 2.0** y en la **Unidad de Tecnologías de la Información de la Facultad de Humanidades y Ciencias de la Educación**, así como en docencia universitaria e investigación.
+He realizado pasantías en **LASIN 2.0** y en la **Unidad TIC de la Facultad de Humanidades y Ciencias de la Educación**, además de desempeñarme como auxiliar titular en docencia e investigación.
 
-> **Proyecto de grado 2027:** busco colaborar con empresas, instituciones o grupos de investigación en soluciones de ingeniería de software, digitalización, automatización e IA aplicada. Me motiva transformar necesidades reales en productos útiles, bien diseñados y mantenibles.
+<p align="center">
+  <a href="https://www.linkedin.com/in/oscar-luis-luj%C3%A1n-nacho-097184344/"><img src="assets/availability.svg" width="100%" alt="Proyecto de grado 2027: abierto a propuestas de empresas, instituciones y equipos de investigación. Contactar por LinkedIn." /></a>
+</p>
 
 ## Proyectos destacados
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>LASIN 2.0</h3>
-      <p><strong>Plataforma académica institucional · Colaborativo</strong></p>
-      <p>Co-desarrollo full stack de módulos académicos, integración de servicios, paneles de administración y automatización de notificaciones.</p>
-      <p><img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-380A85?style=flat-square&logo=fastapi&logoColor=white" /> <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-6B43A9?style=flat-square&logo=vuedotjs&logoColor=white" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-625B70?style=flat-square&logo=postgresql&logoColor=white" /> <img alt="Docker" src="https://img.shields.io/badge/Docker-380A85?style=flat-square&logo=docker&logoColor=white" /></p>
-      <a href="https://github.com/CarolinaCh007/lasinp"><strong>Repositorio del equipo ↗</strong></a>
-      · <a href="https://github.com/CarolinaCh007/lasinp/commits?author=OscarLuisLujan">Mis contribuciones</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>ConectaComunidad</h3>
-      <p><strong>Marketplace turístico · MVP</strong></p>
-      <p>Plataforma de gestión turística con catálogo, paquetes, salidas, reservas, pagos y paneles por rol. API modular y base de datos relacional.</p>
-      <p><img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-380A85?style=flat-square&logo=vuedotjs&logoColor=white" /> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-6B43A9?style=flat-square&logo=typescript&logoColor=white" /> <img alt="Express" src="https://img.shields.io/badge/Express-625B70?style=flat-square&logo=express&logoColor=white" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-380A85?style=flat-square&logo=postgresql&logoColor=white" /></p>
-      <a href="https://github.com/OscarLuisLujan/MVP-frontend"><strong>Frontend ↗</strong></a>
-      · <a href="https://github.com/OscarLuisLujan/MVP-backend"><strong>Backend ↗</strong></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>IA para inspecciones urbanas</h3>
-      <p><strong>Inteligencia artificial aplicada · Proyecto en equipo</strong></p>
-      <p>Prototipo académico de clasificación y regresión de riesgo, con redes neuronales y análisis de imágenes. Evaluación con datos sintéticos.</p>
-      <p><img alt="Python" src="https://img.shields.io/badge/Python-380A85?style=flat-square&logo=python&logoColor=white" /> <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-6B43A9?style=flat-square&logo=tensorflow&logoColor=white" /> <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-625B70?style=flat-square&logo=opencv&logoColor=white" /> <img alt="Flask" src="https://img.shields.io/badge/Flask-380A85?style=flat-square&logo=flask&logoColor=white" /></p>
-      <a href="https://github.com/OscarLuisLujan/ProyectoFinal---IA"><strong>Ver proyecto ↗</strong></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Backend Tutorías</h3>
-      <p><strong>Autenticación y gestión de usuarios · Prototipo</strong></p>
-      <p>API REST con JWT, refresh tokens, validación de datos, control de acceso y persistencia en PostgreSQL.</p>
-      <p><img alt="Node.js" src="https://img.shields.io/badge/Node.js-380A85?style=flat-square&logo=nodedotjs&logoColor=white" /> <img alt="Express" src="https://img.shields.io/badge/Express-6B43A9?style=flat-square&logo=express&logoColor=white" /> <img alt="JWT" src="https://img.shields.io/badge/JWT-625B70?style=flat-square&logo=jsonwebtokens&logoColor=white" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-380A85?style=flat-square&logo=postgresql&logoColor=white" /></p>
-      <a href="https://github.com/OscarLuisLujan/Proyecto-Backend-tutorias"><strong>Ver API ↗</strong></a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>Modelado matemático y métodos numéricos</h3>
-      <p>Aplicación web interactiva de siete escenarios de simulación, análisis matemático y visualización de datos en el contexto de La Paz. Proyecto académico con una demostración disponible en GitHub Pages.</p>
-      <p><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-380A85?style=flat-square&logo=javascript&logoColor=white" /> <img alt="HTML5" src="https://img.shields.io/badge/HTML5-6B43A9?style=flat-square&logo=html5&logoColor=white" /> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-625B70?style=flat-square&logo=css3&logoColor=white" /> <img alt="Chart.js" src="https://img.shields.io/badge/Chart.js-380A85?style=flat-square&logo=chartdotjs&logoColor=white" /></p>
-      <a href="https://oscarluislujan.github.io/Proyecto-Final/"><strong>Probar demostración en vivo ↗</strong></a>
-      · <a href="https://github.com/OscarLuisLujan/Proyecto-Final">Ver código</a>
-    </td>
-  </tr>
-</table>
+<p align="center"><a href="https://github.com/CarolinaCh007/lasinp"><img width="49%" src="assets/project-lasin.svg" alt="LASIN 2.0 — Plataforma académica colaborativa: módulos académicos, paneles y notificaciones. FastAPI, Vue 3, PostgreSQL, Docker." /></a>&nbsp;<a href="https://github.com/OscarLuisLujan/MVP-frontend"><img width="49%" src="assets/project-conecta.svg" alt="ConectaComunidad — Marketplace turístico: reservas, paquetes, pagos y paneles de gestión por rol. Vue 3, TypeScript, Express y PostgreSQL." /></a></p>
+<p align="center"><strong>LASIN:</strong> <a href="https://github.com/CarolinaCh007/lasinp/commits?author=OscarLuisLujan">Mis contribuciones</a> &nbsp;·&nbsp; <strong>ConectaComunidad:</strong> <a href="https://github.com/OscarLuisLujan/MVP-frontend">Frontend</a> / <a href="https://github.com/OscarLuisLujan/MVP-backend">Backend</a></p>
+
+<p align="center"><a href="https://github.com/OscarLuisLujan/ProyectoFinal---IA"><img width="49%" src="assets/project-ia.svg" alt="IA para inspecciones urbanas — redes neuronales y análisis de imágenes para estimar riesgo. Python, TensorFlow, OpenCV, Flask." /></a>&nbsp;<a href="https://github.com/OscarLuisLujan/Proyecto-Backend-tutorias"><img width="49%" src="assets/project-tutorias.svg" alt="Backend Tutorías — API REST, autenticación JWT, usuarios y PostgreSQL." /></a></p>
+
+<p align="center"><a href="https://oscarluislujan.github.io/Proyecto-Final/"><img src="assets/project-numericos.svg" width="100%" alt="Modelado matemático y métodos numéricos: siete escenarios de simulación, análisis matemático y visualización de datos en La Paz. JavaScript, HTML5, CSS3, Chart.js." /></a></p>
+<p align="center"><a href="https://oscarluislujan.github.io/Proyecto-Final/"><strong>Probar demostración en vivo ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/OscarLuisLujan/Proyecto-Final">Ver código</a></p>
+
+<sub>LASIN 2.0 y el proyecto de IA son trabajos colaborativos; la IA es un prototipo académico evaluado con datos sintéticos. Los demás son proyectos y prototipos de desarrollo; consulta su documentación para conocer el alcance.</sub>
 
 ## Stack tecnológico
 
-<table>
-  <tr>
-    <td width="25%" valign="top"><strong>Frontend</strong><br><sub>Interfaces y experiencia de usuario</sub></td>
-    <td>
-      <img alt="Vue.js 3" src="https://img.shields.io/badge/Vue.js%203-380A85?style=flat-square&logo=vuedotjs&logoColor=white" /> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-6B43A9?style=flat-square&logo=javascript&logoColor=white" /> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-380A85?style=flat-square&logo=typescript&logoColor=white" /> <img alt="React" src="https://img.shields.io/badge/React-6B43A9?style=flat-square&logo=react&logoColor=white" /> <img alt="Angular" src="https://img.shields.io/badge/Angular-380A85?style=flat-square&logo=angular&logoColor=white" /> <img alt="HTML5" src="https://img.shields.io/badge/HTML5-625B70?style=flat-square&logo=html5&logoColor=white" /> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-380A85?style=flat-square&logo=css3&logoColor=white" />
-      <br><sub>Pinia · Vite · CoreUI · UI/UX · Diseño responsive</sub>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top"><strong>Backend</strong><br><sub>Servicios y arquitectura</sub></td>
-    <td>
-      <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-380A85?style=flat-square&logo=fastapi&logoColor=white" /> <img alt="Python" src="https://img.shields.io/badge/Python-6B43A9?style=flat-square&logo=python&logoColor=white" /> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-380A85?style=flat-square&logo=nodedotjs&logoColor=white" /> <img alt="Express" src="https://img.shields.io/badge/Express-625B70?style=flat-square&logo=express&logoColor=white" /> <img alt="PHP" src="https://img.shields.io/badge/PHP-6B43A9?style=flat-square&logo=php&logoColor=white" /> <img alt="Laravel" src="https://img.shields.io/badge/Laravel-380A85?style=flat-square&logo=laravel&logoColor=white" /> <img alt="Flask" src="https://img.shields.io/badge/Flask-625B70?style=flat-square&logo=flask&logoColor=white" /> <img alt="Java" src="https://img.shields.io/badge/Java-380A85?style=flat-square&logo=openjdk&logoColor=white" />
-      <br><sub>API REST · MVC · autenticación y autorización · integración de servicios</sub>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top"><strong>Infraestructura & datos</strong><br><sub>Persistencia y automatización</sub></td>
-    <td>
-      <img alt="Docker" src="https://img.shields.io/badge/Docker-380A85?style=flat-square&logo=docker&logoColor=white" /> <img alt="Git" src="https://img.shields.io/badge/Git-6B43A9?style=flat-square&logo=git&logoColor=white" /> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-625B70?style=flat-square&logo=githubactions&logoColor=white" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-380A85?style=flat-square&logo=postgresql&logoColor=white" /> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-6B43A9?style=flat-square&logo=mysql&logoColor=white" />
-      <br><sub>Docker Hub · Portainer · Oracle · SQL Server · modelado relacional · migraciones</sub>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top"><strong>IA y analítica</strong><br><sub>Experimentación académica</sub></td>
-    <td>
-      <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-380A85?style=flat-square&logo=tensorflow&logoColor=white" /> <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-6B43A9?style=flat-square&logo=scikitlearn&logoColor=white" /> <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-380A85?style=flat-square&logo=opencv&logoColor=white" /> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-625B70?style=flat-square&logo=numpy&logoColor=white" /> <img alt="pandas" src="https://img.shields.io/badge/pandas-380A85?style=flat-square&logo=pandas&logoColor=white" />
-      <br><sub>Clasificación · regresión · preprocesamiento · visualización de datos</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/skills-frontend.svg" width="49%" alt="Frontend y UI/UX: Vue 3, TypeScript, JavaScript, React, Angular, HTML5, CSS3, Vite. Pinia y CoreUI." />&nbsp;<img src="assets/skills-backend.svg" width="49%" alt="Backend: Python, FastAPI, Node.js, Express, PHP, Laravel, Flask, Java. REST, MVC y JWT." />
+</p>
+<p align="center">
+  <img src="assets/skills-infra.svg" width="49%" alt="Infraestructura y datos: PostgreSQL, MySQL, Docker, Git, GitHub, GitHub Actions, Docker Hub, Portainer, Oracle, SQL Server." />&nbsp;<img src="assets/skills-ai.svg" width="49%" alt="IA y analítica académica: Python, TensorFlow, OpenCV, scikit-learn, NumPy y pandas." />
+</p>
 
-<sub>Stack basado en las habilidades de mi CV y en las tecnologías utilizadas en mis proyectos. Algunas corresponden a formación o experimentación académica.</sub>
+<sub>Stack basado en mi CV y proyectos. Algunas herramientas corresponden a formación y experimentación académica; no son niveles de dominio.</sub>
+
+## Actividad en GitHub
+
+<p align="center">
+  <a href="https://github.com/OscarLuisLujan?tab=overview"><img src="assets/dashboard.svg" width="100%" alt="Dashboard de actividad: contribuciones, días activos, repositorios públicos, distribución mensual y lenguajes principales. Fecha de actualización indicada en la gráfica." /></a>
+</p>
+
+<sub>Métricas públicas de GitHub, no estimaciones. El desglose por lenguaje utiliza el lenguaje principal de cada repositorio propio de código (excluye este perfil y forks).</sub>
 
 ## Experiencia profesional
-
 | Periodo | Institución y aporte |
 | :--- | :--- |
 | **2026** | **Pasante · Laboratorio Superior de Informática (LASIN), UMSA** — Co-desarrollo de LASIN 2.0 con FastAPI y Vue 3, paneles académicos, notificaciones automatizadas por correo, gestión del portal, contenidos e inscritos. Apoyo a la cobertura técnica y streaming del lanzamiento institucional. |
@@ -127,14 +73,9 @@ Cuento con experiencia como pasante en **LASIN 2.0** y en la **Unidad de Tecnolo
 
 ## Contacto y colaboración
 
-Me interesan especialmente los proyectos que integren **desarrollo full stack, experiencia de usuario, ingeniería de software y automatización** con una necesidad real de usuarios o instituciones.
+Me interesan especialmente los proyectos que integren **desarrollo full stack, experiencia de usuario, ingeniería de software y automatización** para resolver necesidades reales de usuarios o instituciones.
 
-<div align="center">
+<p align="center"><a href="https://www.linkedin.com/in/oscar-luis-luj%C3%A1n-nacho-097184344/"><img alt="Conversemos por LinkedIn" src="https://img.shields.io/badge/Conversemos_en_LinkedIn-380A85?style=for-the-badge&logo=linkedin&logoColor=white" /></a></p>
+<p align="center"><sub>Computer Science student · Software Developer · Open to final-year project collaboration.</sub></p>
 
-**¿Tienes una oportunidad de proyecto de grado o una propuesta de colaboración?**
-
-<a href="https://www.linkedin.com/in/oscar-luis-luj%C3%A1n-nacho-097184344/"><img alt="Contactar por LinkedIn" src="https://img.shields.io/badge/Conversemos_en_LinkedIn-380A85?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-
-<sub>Computer Science student · Software Developer · Open to final-year project collaboration.</sub>
-
-</div>
+<!-- Iconos de tecnologías: Skill Icons (tandpfun), licencia MIT incluida en assets/SKILL-ICONS-LICENSE.txt. -->
