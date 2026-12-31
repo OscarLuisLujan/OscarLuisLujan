@@ -1,0 +1,25 @@
+name: Renderizar proyectos y tecnologías
+on:
+  workflow_dispatch:
+  push:
+    branches: [portfolio-v5]
+    paths: ['docs/portafolio.html', 'scripts/render_profile.py', '.github/workflows/portfolio.yml']
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install playwright==1.51.0 Pillow==11.2.1
+      - run: python scripts/render_profile.py
+      - name: Guardar imágenes del README
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/v5
+          if ! git diff --cached --quiet; then
+            git commit -m 'Generar tarjetas y animaciones para tres tamaños de pantalla'
+            git push
+          fi
