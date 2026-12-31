@@ -18,184 +18,21 @@ He realizado pasantías en **LASIN 2.0** y en la **Unidad TIC de la Facultad de 
 
 ## Proyectos destacados
 
-<table>
-<tr>
-<td colspan="2" valign="top">
+<a href="https://oscarluislujan.github.io/OscarLuisLujan/portafolio.html#proyectos"><picture><source media="(max-width: 670px)" srcset="assets/v5/mobile-projects.png"><source media="(max-width: 1024px)" srcset="assets/v5/tablet-projects.png"><img width="100%" src="assets/v5/desktop-projects.png" alt="ConectaComunidad · LASIN 2.0 · IA para inspecciones urbanas · Backend Tutorías · Modelado matemático y métodos numéricos"></picture></a>
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/codigo/bar-0.png"><img src="assets/codigo/bar-0.gif" alt="MVP-frontend + MVP-backend — Marketplace turístico · MVP" width="100%"></picture>
-
-### ConectaComunidad
-
-Gestión de paquetes, salidas, reservas, pagos y paneles por rol.
-
-<code>stack: [Vue 3 · TypeScript · Express · PostgreSQL]</code>
-
-<p><img src="assets/icons/vue.svg" width="28" height="28" alt="vue">&nbsp;<img src="assets/icons/typescript.svg" width="28" height="28" alt="typescript">&nbsp;<img src="assets/icons/express.svg" width="28" height="28" alt="express">&nbsp;<img src="assets/icons/postgresql.svg" width="28" height="28" alt="postgresql"></p>
-
-[Frontend](https://github.com/OscarLuisLujan/MVP-frontend) · [Backend](https://github.com/OscarLuisLujan/MVP-backend)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/codigo/bar-1.png"><img src="assets/codigo/bar-1.gif" alt="CarolinaCh007/lasinp — Plataforma académica · Equipo" width="100%"></picture>
-
-### LASIN 2.0
-
-<sub>Plataforma académica · Equipo</sub>
-
-Módulos académicos, paneles de gestión, notificaciones automatizadas e integración de servicios.
-
-<code>stack: [FastAPI · Vue 3 · PostgreSQL · Docker]</code>
-
-<p><img src="assets/icons/fastapi.svg" width="28" height="28" alt="fastapi">&nbsp;<img src="assets/icons/vue.svg" width="28" height="28" alt="vue">&nbsp;<img src="assets/icons/postgresql.svg" width="28" height="28" alt="postgresql">&nbsp;<img src="assets/icons/docker.svg" width="28" height="28" alt="docker"></p>
-
-[Repositorio del equipo](https://github.com/CarolinaCh007/lasinp) · [Mis contribuciones](https://github.com/CarolinaCh007/lasinp/commits?author=OscarLuisLujan)
-
-</td>
-<td width="50%" valign="top">
-
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/codigo/bar-2.png"><img src="assets/codigo/bar-2.gif" alt="ProyectoFinal---IA — IA aplicada · Proyecto colaborativo" width="100%"></picture>
-
-### IA para inspecciones urbanas
-
-<sub>IA aplicada · Proyecto colaborativo</sub>
-
-Redes neuronales y análisis de imágenes para estimar riesgo. Evaluación con datos sintéticos.
-
-<code>stack: [Python · TensorFlow · OpenCV · Flask]</code>
-
-<p><img src="assets/icons/python.svg" width="28" height="28" alt="python">&nbsp;<img src="assets/icons/tensorflow.svg" width="28" height="28" alt="tensorflow">&nbsp;<img src="assets/icons/opencv.svg" width="28" height="28" alt="opencv">&nbsp;<img src="assets/icons/flask.svg" width="28" height="28" alt="flask"></p>
-
-[Código y documentación](https://github.com/OscarLuisLujan/ProyectoFinal---IA)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/codigo/bar-3.png"><img src="assets/codigo/bar-3.gif" alt="Proyecto-Backend-tutorias — API REST · Prototipo" width="100%"></picture>
-
-### Backend Tutorías
-
-<sub>API REST · Prototipo</sub>
-
-Autenticación JWT, refresh tokens, validaciones, usuarios y persistencia de datos.
-
-<code>stack: [Node.js · Express · PostgreSQL]</code>
-
-<p><img src="assets/icons/node.svg" width="28" height="28" alt="node">&nbsp;<img src="assets/icons/express.svg" width="28" height="28" alt="express">&nbsp;<img src="assets/icons/postgresql.svg" width="28" height="28" alt="postgresql"></p>
-
-[Código y documentación](https://github.com/OscarLuisLujan/Proyecto-Backend-tutorias)
-
-</td>
-<td width="50%" valign="top">
-
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/codigo/bar-4.png"><img src="assets/codigo/bar-4.gif" alt="Proyecto-Final — Simulación · Proyecto académico" width="100%"></picture>
-
-### Modelado matemático y métodos numéricos
-
-<sub>Simulación · Proyecto académico</sub>
-
-Siete escenarios de simulación y visualización de datos aplicados a La Paz.
-
-<code>stack: [JavaScript · HTML5 · CSS3 · Chart.js]</code>
-
-<p><img src="assets/icons/javascript.svg" width="28" height="28" alt="javascript">&nbsp;<img src="assets/icons/html.svg" width="28" height="28" alt="html">&nbsp;<img src="assets/icons/css.svg" width="28" height="28" alt="css"></p>
-
-[Probar demo en vivo](https://oscarluislujan.github.io/Proyecto-Final/) · [Ver código](https://github.com/OscarLuisLujan/Proyecto-Final)
-
-</td>
-</tr>
-</table>
+- **ConectaComunidad** · [Frontend](https://github.com/OscarLuisLujan/MVP-frontend) · [Backend](https://github.com/OscarLuisLujan/MVP-backend)
+- **LASIN 2.0** · [Repositorio del equipo](https://github.com/CarolinaCh007/lasinp) · [Mis contribuciones](https://github.com/CarolinaCh007/lasinp/commits?author=OscarLuisLujan)
+- **IA para inspecciones urbanas** · [Código y documentación](https://github.com/OscarLuisLujan/ProyectoFinal---IA)
+- **Backend Tutorías** · [Código y documentación](https://github.com/OscarLuisLujan/Proyecto-Backend-tutorias)
+- **Modelado matemático y métodos numéricos** · [Probar demo en vivo](https://oscarluislujan.github.io/Proyecto-Final/) · [Ver código](https://github.com/OscarLuisLujan/Proyecto-Final)
 
 <img src="assets/separator.svg" width="100%" alt="">
 
 ## Stack tecnológico
 
-<table>
-<tr>
-<td width="28%" valign="middle">
+<a href="https://oscarluislujan.github.io/OscarLuisLujan/portafolio.html#stack"><picture><source media="(max-width: 670px) and (prefers-reduced-motion: reduce)" srcset="assets/v5/mobile-still.png"><source media="(max-width: 670px)" srcset="assets/v5/mobile-wave.svg"><source media="(max-width: 1024px) and (prefers-reduced-motion: reduce)" srcset="assets/v5/tablet-still.png"><source media="(max-width: 1024px)" srcset="assets/v5/tablet-wave.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v5/desktop-still.png"><img width="100%" src="assets/v5/desktop-wave.svg" alt="Frontend y UI/UX, backend y APIs, datos y Business Intelligence, infraestructura y DevOps, IA y analítica"></picture></a>
 
-### Frontend & UI/UX
-
-<sub>Interfaces web y experiencia de usuario</sub>
-
-</td>
-<td width="72%" valign="top">
-
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/codigo/lane-0.png"><img src="assets/codigo/lane-0.gif" alt="Frontend &amp; UI/UX — Vue 3, TypeScript, JavaScript, React, Angular, HTML5, CSS3, Vite" width="100%"></picture>
-
-<sub><strong>Vue 3 · TypeScript · JavaScript · React · Angular · HTML5 · CSS3 · Vite</strong> · Pinia · CoreUI · Diseño responsive</sub>
-
-</td>
-</tr>
-<tr>
-<td width="28%" valign="middle">
-
-### Backend & APIs
-
-<sub>Servicios, lógica y arquitectura</sub>
-
-</td>
-<td width="72%" valign="top">
-
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/codigo/lane-1.png"><img src="assets/codigo/lane-1.gif" alt="Backend &amp; APIs — Python, FastAPI, Node.js, Express, PHP, Laravel, Flask, Java" width="100%"></picture>
-
-<sub><strong>Python · FastAPI · Node.js · Express · PHP · Laravel · Flask · Java</strong> · REST · MVC · JWT · Integración de servicios</sub>
-
-</td>
-</tr>
-<tr>
-<td width="28%" valign="middle">
-
-### Datos & Business Intelligence
-
-<sub>Bases de datos, análisis y visualización</sub>
-
-</td>
-<td width="72%" valign="top">
-
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/codigo/lane-2.png"><img src="assets/codigo/lane-2.gif" alt="Datos &amp; Business Intelligence — PostgreSQL, MySQL, SQL, NoSQL, ETL, Power BI" width="100%"></picture>
-
-<sub><strong>PostgreSQL · MySQL · SQL · NoSQL · ETL · Power BI</strong> · Oracle · SQL Server · Bases relacionales y no relacionales · ETL · Power BI</sub>
-
-</td>
-</tr>
-<tr>
-<td width="28%" valign="middle">
-
-### Infraestructura & DevOps
-
-<sub>Contenedores y control de versiones</sub>
-
-</td>
-<td width="72%" valign="top">
-
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/codigo/lane-3.png"><img src="assets/codigo/lane-3.gif" alt="Infraestructura &amp; DevOps — Docker, Git, GitHub, GitHub Actions" width="100%"></picture>
-
-<sub><strong>Docker · Git · GitHub · GitHub Actions</strong> · Docker Hub · Portainer · Automatización</sub>
-
-</td>
-</tr>
-<tr>
-<td width="28%" valign="middle">
-
-### IA & analítica
-
-<sub>Experimentación y análisis de imágenes</sub>
-
-</td>
-<td width="72%" valign="top">
-
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/codigo/lane-4.png"><img src="assets/codigo/lane-4.gif" alt="IA &amp; analítica — Python, TensorFlow, OpenCV, scikit-learn" width="100%"></picture>
-
-<sub><strong>Python · TensorFlow · OpenCV · scikit-learn</strong> · NumPy · pandas · Clasificación · Regresión</sub>
-
-</td>
-</tr>
-</table>
+[Explorar tecnologías y controlar la animación](https://oscarluislujan.github.io/OscarLuisLujan/portafolio.html#stack)
 
 <sub>Stack basado en mi CV, proyectos y competencias indicadas; algunas herramientas corresponden a formación y experimentación académica. Iconos representativos de SQL, NoSQL, ETL y BI: Lucide.</sub>
 
